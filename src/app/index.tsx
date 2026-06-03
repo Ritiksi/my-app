@@ -159,6 +159,7 @@ const styles = StyleSheet.create({
     alignSelf: 'stretch',
     paddingHorizontal: Spacing.three,
     paddingVertical: Spacing.four,
+    // borderRadius: Spacing.four,
     borderRadius: Spacing.four,
   },
 });
