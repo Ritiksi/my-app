@@ -1,0 +1,52 @@
+import { BlurView } from 'expo-blur';
+import { LinearGradient } from 'expo-linear-gradient';
+import { StyleSheet, Text, View } from 'react-native';
+
+/**
+ * Shivam component - improved card UI for Expo app
+ */
+const Shivam = ({ name = 'Shivam' }) => {
+  return (
+    <LinearGradient colors={["#0f2027", "#203a43", "#2c5364"]} start={[0,0]} end={[1,1]} style={styles.screen}>
+      <BlurView intensity={60} tint="default" style={styles.cardWrapper}>
+        <View style={styles.card}>
+          <Text style={styles.title}>Hello {name}</Text>
+        </View>
+      </BlurView>
+    </LinearGradient>
+  );
+};
+
+const styles = StyleSheet.create({
+  screen: {
+    flex: 1,
+    backgroundColor: '#F6F7FB',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  card: {
+    backgroundColor: '#FFFFFF',
+    padding: 24,
+    borderRadius: 12,
+    width: '85%',
+    alignItems: 'center',
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.12,
+    shadowRadius: 6,
+  },
+  cardWrapper: {
+    width: '85%',
+    borderRadius: 16,
+    overflow: 'hidden',
+    alignItems: 'center',
+  },
+  title: {
+    color: '#6200EE',
+    fontSize: 20,
+    fontWeight: '700',
+  },
+});
+
+export default Shivam;
