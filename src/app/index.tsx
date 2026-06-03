@@ -9,6 +9,7 @@ import { ThemedView } from '@/components/themed-view';
 import { WebBadge } from '@/components/web-badge';
 import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
 import Ritik from '../components/ritik';
+import Shivangee from '../components/shivangee';
 
 function getDevMenuHint() {
   if (Platform.OS === 'web') {
@@ -39,6 +40,7 @@ export default function HomeScreen() {
       <SafeAreaView style={safeAreaStyle as any}>
         {/* Render Ritik component as the main content */}
         <Ritik />
+        <Shivangee />
       </SafeAreaView>
     </ThemedView>
   );

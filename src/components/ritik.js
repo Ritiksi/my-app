@@ -20,12 +20,13 @@ const Ritik = ({ name = 'Ritik' }) => {
 
 const styles = StyleSheet.create({
   screen: {
-    flex: 1,
     width: '100%',
-    minHeight: '100vh',
+    minHeight: 360,
     backgroundColor: '#F6F7FB',
     justifyContent: 'center',
     alignItems: 'center',
+    borderRadius: 20,
+    paddingVertical: 24,
   },
   card: {
     backgroundColor: '#FFFFFF',
